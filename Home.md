@@ -1,1 +1,1 @@
-Welcome to the Project-Web-2 wiki!
+Welcome to the Project-Web-2!
